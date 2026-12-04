@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Sabores de Colombia: descubre la gastronomía, regiones y platos tradicionales de Colombia.">
+
+    <title>Sabores de Colombia</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="contenedor">
+
+            <a href="index.html" class="logo">
+                Sabores de Colombia
+            </a>
+
+            <nav class="navegacion" aria-label="Navegación principal">
+
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">Inicio</a>
+                    </li>
+
+
+                    <li class="menu-desplegable">
+                        <a href="gastronomia.html">Gastronomía</a>
+
+                        <ul class="submenu">
+                            <li><a href="gastronomia.html#platos">Platos típicos</a></li>
+                            <li><a href="gastronomia.html#bebidas">Bebidas</a></li>
+                            <li><a href="gastronomia.html#postres">Postres</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li>
+                        <a href="regiones.html">Regiones</a>
+                    </li>
+
+                    <li>
+                        <a href="galeria.html">Galería</a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <div class="idiomas" aria-label="Selección de idioma">
+                <a href="index.html" aria-current="page">ES</a>
+                <span>|</span>
+                <a href="index-en.html">EN</a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="slider">
+
+        <div class="slider-contenedor">
+
+            <div class="slider-imagenes">
+
+                <img src="images/bandeja-paisa.jpg"
+                    alt="Bandeja paisa, plato tradicional colombiano"
+                    class="slide activo">
+
+                <img src="images/ajiaco.jpg"
+                    alt="Ajiaco santafereño, sopa tradicional colombiana"
+                    class="slide">
+
+                <img src="images/arepa.jpg"
+                    alt="Arepa colombiana elaborada a base de maíz"
+                    class="slide">
+
+                <img src="images/sancocho.jpg"
+                    alt="Sancocho colombiano con verduras y tubérculos"
+                    class="slide">
+
+            </div>
+
+            <button class="slider-btn anterior"
+                type="button" aria-label="Imagen anterior">
+                &#10094;
+            </button>
+
+            <button class="slider-btn siguiente"
+                type="button" aria-label="Imagen siguiente">
+                &#10095;
+            </button>
+
+            <div class="slider-indicadores">
+                <button class="indicador activo" aria-label="Mostrar imagen 1"></button>
+                <button class="indicador" aria-label="Mostrar imagen 2"></button>
+                <button class="indicador" aria-label="Mostrar imagen 3"></button>
+                <button class="indicador" aria-label="Mostrar imagen 4"></button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="contenedor hero-contenido">
+
+                <div class="hero-texto">
+
+                    <p class="etiqueta">GASTRONOMÍA COLOMBIANA</p>
+
+                    <h1>Descubre los sabores de Colombia</h1>
+
+                    <p id="mensaje-personalizado" class="mensaje-personalizado"></p>
+                  
+                    <p>
+                        Un recorrido por los platos, ingredientes y tradiciones
+                        gastronómicas que representan la diversidad cultural de Colombia.
+                    </p>
+
+                    <a href="gastronomia.html" class="boton">
+                        Explorar gastronomía
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="bienvenida">
+
+            <div class="contenedor">
+
+                <p class="etiqueta">BIENVENIDOS</p>
+
+                <h2>Una cultura que también se disfruta</h2>
+
+                <p>
+                    La gastronomía colombiana reúne sabores, ingredientes y
+                    tradiciones provenientes de diferentes regiones del país.
+                    Cada preparación cuenta una parte de la historia y la
+                    identidad cultural de sus comunidades.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="destacados">
+
+            <div class="contenedor">
+
+                <p class="etiqueta">PLATOS DESTACADOS</p>
+
+                <h2>Sabores tradicionales</h2>
+
+                <div class="tarjetas">
+
+                    <article class="tarjeta">
+
+                        <div class="tarjeta-imagen">
+                            <img src="images/bandeja-paisa.jpg"
+                                alt="Bandeja paisa, plato tradicional de la región Andina de Colombia">
+                        </div>
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Bandeja Paisa</h3>
+
+                            <p>
+                                Preparación tradicional de la región Andina,
+                                reconocida por la variedad de sus ingredientes.
+                            </p>
+
+                            <a href="gastronomia.html">
+                                Conocer más
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="tarjeta">
+
+                        <div class="tarjeta-imagen">
+                            <img src="images/ajiaco.jpg"
+                                alt="Ajiaco colombiano servido en un plato tradicional">
+                        </div>
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Ajiaco</h3>
+
+                            <p>
+                                Sopa tradicional preparada con diferentes
+                                variedades de papa y otros ingredientes.
+                            </p>
+
+                            <a href="gastronomia.html">
+                                Conocer más
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="tarjeta">
+
+                        <div class="tarjeta-imagen">
+                            <img src="images/arepa.jpg"
+                                alt="Arepa colombiana, alimento tradicional de Colombia">
+                        </div>
+
+                        <div class="tarjeta-contenido">
+
+                            <h3>Arepa</h3>
+
+                            <p>
+                                Alimento tradicional elaborado principalmente
+                                a base de maíz y presente en diferentes regiones.
+                            </p>
+
+                            <a href="gastronomia.html">
+                                Conocer más
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="pie-pagina">
+
+        <div class="contenedor">
+
+            <p>
+                &copy; 2026 Sabores de Colombia.
+                Proyecto académico.
+            </p>
+
+            <p>
+                Sitio web desarrollado con HTML5 y CSS3.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+
+</html>
